@@ -17,6 +17,25 @@
       Sound = false;
     };
 
+    dock = {
+      appswitcher-all-displays = false;
+      autohide = true;
+      dashboard-in-overlay = true;
+      expose-animation-duration = 1.2;
+      expose-group-apps = true;
+      minimize-to-application = true;
+      mru-spaces = false;
+      orientation = "bottom";
+      scroll-to-open = true;
+      show-process-indicators = true;
+      show-recents = false;
+      tilesize = 56;
+      wvous-bl-corner = 3; # Application Windows
+      wvous-br-corner = 4; # Desktop
+      wvous-tl-corner = 2; # Mission Control
+      wvous-tr-corner = 12; # Notification Center
+    };
+
     finder = {
       AppleShowAllExtensions = true;
       AppleShowAllFiles = true;

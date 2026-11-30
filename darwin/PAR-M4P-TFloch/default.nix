@@ -14,7 +14,6 @@
     ../../nixos/common/optional/fish.nix
 
     ../common/optional/macos.nix
-    ../common/optional/dock.nix
     ../common/optional/homebrew.nix
     ../common/optional/rex.nix
   ];
