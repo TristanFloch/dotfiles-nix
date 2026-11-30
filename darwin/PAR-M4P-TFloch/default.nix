@@ -52,6 +52,8 @@
     ];
   };
 
+  system.defaults.WindowManager.GloballyEnabled = true; # MacOS Stage Manager
+
   users.users.tristan = {
     name = config.system.primaryUser;
     home = "/Users/${config.users.users.tristan.name}";

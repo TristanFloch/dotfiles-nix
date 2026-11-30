@@ -115,7 +115,7 @@
       EnableTilingByEdgeDrag = true;
       EnableTilingOptionAccelerator = true;
       EnableTopTilingByEdgeDrag = true;
-      GloballyEnabled = false;
+      GloballyEnabled = lib.mkDefault false; # Stage Manager
       HideDesktop = true;
       StageManagerHideWidgets = true;
       StandardHideDesktopIcons = false;
