@@ -48,12 +48,13 @@
       ShowPathbar = true;
       ShowRemovableMediaOnDesktop = true;
       ShowStatusBar = true;
+      _FXEnableColumnAutoSizing = true;
       _FXShowPosixPathInTitle = true;
       _FXSortFoldersFirst = true;
     };
 
     hitoolbox = {
-      AppleFnUsageType = "Show Emoji & Symbols";
+      AppleFnUsageType = null; # "Show Emoji & Symbols"
     };
 
     loginwindow = {
