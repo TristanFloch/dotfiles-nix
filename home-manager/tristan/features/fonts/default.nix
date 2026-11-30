@@ -48,9 +48,8 @@ in
       nerd-fonts.sauce-code-pro
       nerd-fonts.adwaita-mono
       nerd-fonts.inconsolata-go
-      # From unstable: Nerd Fonts >= 3.5.0 has glyphs doom-modeline uses
-      # (e.g. nf-cod-worktree, U+EC7E) that the 3.4.0 build in stable lacks.
       unstable.nerd-fonts.iosevka
+      unstable.nerd-fonts.symbols-only
     ]
     ++ [ materialDesignIconDesktop ];
 }
